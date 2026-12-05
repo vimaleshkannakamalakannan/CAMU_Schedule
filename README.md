@@ -28,7 +28,7 @@ Construct the complete table.
 Add a header/footer displaying copyright information.
 
 ### Step 8:
-Publish the website in the LocalHost.
+Publish the website in the   LocalHost.
 
 ## PROGRAM :
 index.html
@@ -177,7 +177,7 @@ index.html
 
 ## OUTPUT:
 
-![Output](<output.png>)
+![alt text](<Screenshot 2026-12-05 094910.png>)
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
