@@ -177,6 +177,7 @@ index.html
 
 ## OUTPUT:
 
+![Output](<output.png>)
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
